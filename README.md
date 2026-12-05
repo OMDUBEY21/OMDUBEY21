@@ -1,16 +1,142 @@
-## Hi there 👋
+# 👋 Hey there, I'm Om Dubey!
 
-<!--
-**OMDUBEY21/OMDUBEY21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 AI Engineer | Generative AI | Agentic AI | Backend Engineering
 
-Here are some ideas to get you started:
+**I build intelligent systems that turn complex workflows into automated, scalable solutions.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AI Engineer at **Saint-Gobain**, working at the intersection of Generative AI, LLMs, RAG architectures, multi-agent systems and backend engineering.
+
+I enjoy taking AI ideas from architecture to implementation — building systems that solve real-world problems, automate engineering workflows and make knowledge more accessible.
+
+📍 Mumbai, India  
+💼 AI Engineer @ Saint-Gobain (Group IT)  
+🎓 B.Tech Computer Engineering (Data Science) | CGPA: 9.09  
+🏆 SPARK Award 2025–2026
+
+---
+
+## 🚀 What I'm Building
+
+- 🧠 **Enterprise RAG Systems** — Designing intelligent knowledge platforms with hybrid retrieval, semantic search, reranking and evaluation.
+- 🤖 **Agentic AI Systems** — Building multi-agent workflows using LangGraph, LangChain and LLM-powered tools.
+- ⚙️ **AI Engineering Automation** — Connecting Jira, GitLab and SonarQube to automate software development workflows, from task discovery to merge requests.
+- 🌐 **AI-Powered Applications** — Building intelligent applications with Python, FastAPI, Django, React and Next.js.
+- 🔬 **Exploring What's Next** — MCP, GraphRAG, Knowledge Graphs, AI evaluation and autonomous agents.
+
+## ⭐ Featured Projects
+
+### 🧠 Enterprise Knowledge Platform
+*Enterprise RAG | Python | FastAPI | LangChain | Qdrant | BM25*
+
+An enterprise knowledge retrieval platform designed to make organizational documents accessible through natural-language conversations.
+
+- Multi-format document ingestion and metadata enrichment.
+- Document-aware chunking and embedding generation.
+- Hybrid retrieval using BM25 and dense vector search.
+- Reciprocal Rank Fusion and cross-encoder reranking.
+- Evaluation using Recall@K, MRR, NDCG@K and answer faithfulness.
+
+### 🤖 AI Engineering Workflow Orchestrator
+*Agentic AI | LangGraph | FastAPI | Next.js | PostgreSQL | Redis*
+
+An AI-powered engineering assistant integrating Jira, GitLab and SonarQube to automate the software development lifecycle.
+
+- Six-agent orchestration architecture.
+- Jira-driven task discovery and repository analysis.
+- Isolated Git worktrees and Docker-based execution.
+- Automated testing, code validation and merge request creation.
+- Human-in-the-loop approval and scheduled workflow execution.
+- Adopted by 40+ developers, reducing ticket turnaround time by 50%.
+
+### 🚀 WebGen AI
+*Multi-Agent Systems | GPT-4o | Groq | Chainlit | Vercel*
+
+An AI-powered platform that converts natural-language requirements into fully functional multi-page websites.
+
+- Four-agent architecture: Planner, Coder, Reviewer and Deployer.
+- Automated quality checks before deployment.
+- Section-level editing without regenerating the entire website.
+- Automated Vercel deployment.
+- Approximately 90% generation accuracy across 50+ test websites.
+
+---
+
+## 🛠️ Tech Stack & Technologies
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Generative AI & Agentic AI
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+
+### Backend & Frameworks
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+### Databases & Retrieval
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
+
+### Cloud, DevOps & Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🥇 **SPARK Award (2025–2026)** — Recognized for outstanding performance and contributions to enterprise and AI innovation initiatives.
+- 🏅 **Top 3 Finalist — Innovation Champion 2025** — Selected among 60+ teams for an AI-powered POC generator.
+- 🏆 **1st Place — Inter-College Hackathon** — Led a team of 7 to victory at the TIAA India hackathon.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=OMDUBEY21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMDUBEY21&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=OMDUBEY21&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OMDUBEY21&theme=tokyo-night&hide_border=true" width="100%"/>
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in discussing AI engineering, Generative AI, Agentic AI, backend architecture, innovative projects and opportunities to build something impactful.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OMDUBEY21)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omrkd2002@gmail.com)
+
+---
+
+<p align="center">
+  <b>⚡ Building. Learning. Automating. Innovating.</b>
+  <br/>
+  <i>"The future belongs to those who build it."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=OMDUBEY21&style=flat-square&color=blueviolet" alt="Profile views"/>
+</p>
