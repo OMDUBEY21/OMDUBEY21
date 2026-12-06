@@ -36,17 +36,32 @@ An enterprise knowledge retrieval platform designed to make organizational docum
 - Reciprocal Rank Fusion and cross-encoder reranking.
 - Evaluation using Recall@K, MRR, NDCG@K and answer faithfulness.
 
-### 🤖 AI Engineering Workflow Orchestrator
-*Agentic AI | LangGraph | FastAPI | Next.js | PostgreSQL | Redis*
+### 🤖 AI Engineering Workflow Orchestrator (DevOrbit)
+*Agentic AI | LangGraph | Claude Code | FastAPI | Next.js | PostgreSQL | Redis | Celery | Docker*
 
-An AI-powered engineering assistant integrating Jira, GitLab and SonarQube to automate the software development lifecycle.
+**Purpose:** Developers lose time switching between Jira, GitLab, SonarQube, Confluence and the terminal. DevOrbit replaces that with one conversation: a Supervisor routes each request to 8 specialist agents, and every write waits for human approval.
 
-- Six-agent orchestration architecture.
-- Jira-driven task discovery and repository analysis.
-- Isolated Git worktrees and Docker-based execution.
-- Automated testing, code validation and merge request creation.
-- Human-in-the-loop approval and scheduled workflow execution.
-- Adopted by 40+ developers, reducing ticket turnaround time by 50%.
+**How it delivers:**
+
+- **Ticket to merge request:** Reads the Jira ticket, plans from the real code, implements in isolated Git worktrees, runs tests in Docker sandboxes, debugs failures within a bounded number of rounds, reviews the diff, then commits, pushes and opens a GitLab merge request.
+- **Human in the loop:** Approval gates on every write, with PostgreSQL-checkpointed workflows that resume after failures.
+- **Evaluation built in:** Static checks and LLM-based requirement checks on every diff, plus a dashboard for completion rate, per-agent latency and token cost.
+- **Automation:** Celery Beat schedules recurring and event-triggered Jira and GitLab tasks with exactly-once execution.
+
+**Usage and results (measured from the platform's own execution records):**
+
+| Metric | Result |
+|---|---|
+| Workflows executed | **218**, with **89%** completion |
+| Agent-step success | **94%** |
+| Claude Code job success | **95%** |
+| Code change sets / GitLab MRs | **53** / **26** |
+| Agent-proposed actions approved | **90%** (37 approvals) |
+| Time to analyze a ticket / implement it | **~1.2 min** / **~30 s** |
+| LLM cost per call | **~$0.03** |
+| Automated tests | **215** |
+
+[Project walkthrough with screenshots](https://github.com/OMDUBEY21/devorbit-public)
 
 ### 🚀 WebGen AI
 *Multi-Agent Systems | GPT-4o | Groq | Chainlit | Vercel*
