@@ -21,7 +21,7 @@ I enjoy taking AI ideas from architecture to implementation — building systems
 - 🤖 **Agentic AI Systems** — Building multi-agent workflows using LangGraph, LangChain and LLM-powered tools.
 - ⚙️ **AI Engineering Automation** — Connecting Jira, GitLab and SonarQube to automate software development workflows, from task discovery to merge requests.
 - 🌐 **AI-Powered Applications** — Building intelligent applications with Python, FastAPI, Django, React and Next.js.
-- 🔬 **Exploring What's Next** — MCP, GraphRAG, Knowledge Graphs, AI evaluation and autonomous agents.
+- 🔬 **Everyday Working on** — MCP, GraphRAG, Knowledge Graphs, AI evaluation and autonomous agents.
 
 ## ⭐ Featured Projects
 
