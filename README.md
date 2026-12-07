@@ -26,27 +26,37 @@ I enjoy taking AI ideas from architecture to implementation — building systems
 ## ⭐ Featured Projects
 
 ### 🧠 Enterprise Knowledge Platform (RAG)
+
 *Enterprise RAG | Python | FastAPI | LangChain | Qdrant | BGE-M3 | BM25 | Weighted RRF | Cross-Encoder Reranking | OpenAI API | Redis*
 
-**Purpose:** Organizational knowledge is scattered across documents and hard to search. This platform answers natural-language questions from those documents, with citations, and limits hallucination by checking retrieval confidence before it answers.
+**Purpose:** Organizational knowledge is scattered across documents and difficult to search. This platform enables users to ask natural-language questions and receive context-grounded answers with source citations while reducing hallucinations through retrieval confidence validation.
 
 **How it delivers:**
 
-- **Ingestion:** Multi-format documents with metadata enrichment, structure-aware parent-child chunking (~700 tokens, 120-token overlap), BGE-M3 embeddings and Qdrant indexing, with content-hash deduplication and document versioning.
-- **Hybrid retrieval:** Qdrant dense search and BM25, combined with Weighted Reciprocal Rank Fusion and reranked by a cross-encoder.
-- **Grounded answers:** Confidence-scored retrieval with an automatic relaxed-filter retry and a company-scoped web-search fallback.
-- **Traceability:** Every answer carries chunk-level citations.
+- **Ingestion:** Multi-format document processing with metadata enrichment, structure-aware parent-child chunking (~700 tokens, 120-token overlap), BGE-M3 embeddings, Qdrant indexing, content-hash deduplication, and document versioning.
+- **Hybrid Retrieval:** Combines Qdrant dense vector search and BM25 sparse retrieval using Weighted Reciprocal Rank Fusion (RRF), followed by Cross-Encoder Reranking for improved relevance.
+- **Grounded Answers:** Confidence-based retrieval validation with automatic relaxed-filter retries and company-scoped web-search fallback when internal knowledge is insufficient.
+- **Traceability:** Every generated answer includes chunk-level source citations for transparent and verifiable responses.
 
-**Evaluation results (100 queries):**
+**Evaluation Results (100 Queries):**
 
 | Metric | Result |
-|---|---|
+|:---|:---:|
 | Recall@10 | **100%** |
 | MRR@10 | **0.89** |
 | Recall@5 | **98.1% → 100%** |
 | nDCG@10 | **1.00** |
 
+**Evaluation Methodology:**
+- **Dataset:** 100 natural-language evaluation queries.
+- **Retrieval:** Hybrid Dense Vector Search + BM25.
+- **Ranking:** Weighted Reciprocal Rank Fusion + Cross-Encoder Reranking.
+- **Metrics:** Recall@K, MRR@K, and nDCG@K to evaluate retrieval coverage and ranking effectiveness.
+- **Optimization:** Baseline versus optimized retrieval performance.
+
 [Project overview with screenshots](https://github.com/OMDUBEY21/Enterprise-Knowledge-Platform)
+
+---
 
 ### 🤖 AI Engineering Workflow Orchestrator (DevOrbit)
 *Agentic AI | LangGraph | Claude Code | FastAPI | Next.js | PostgreSQL | Redis | Celery | Docker*
