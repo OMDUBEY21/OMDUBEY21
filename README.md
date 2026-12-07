@@ -54,7 +54,7 @@ I enjoy taking AI ideas from architecture to implementation — building systems
 - **Metrics:** Recall@K, MRR@K, and nDCG@K to evaluate retrieval coverage and ranking effectiveness.
 - **Optimization:** Baseline versus optimized retrieval performance.
 
-[Project overview with screenshots](https://github.com/OMDUBEY21/Enterprise-Knowledge-Platform)
+[Project overview with screenshots](https://github.com/OMDUBEY21/Enterprise-Knowledge-Platform-public)
 
 ---
 
